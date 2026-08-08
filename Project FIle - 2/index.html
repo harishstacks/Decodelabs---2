@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DecodeLabs Frontend Development | Project 2</title>
+  <meta name="description" content="Project 2: a responsive web layout built with CSS media queries, responsive navigation, and clean spacing and alignment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="#top">
+        <span class="site-header__brand-mark">DecodeLabs</span>
+        <span class="site-header__brand-subtitle">Frontend Development</span>
+      </a>
+
+      <input class="site-nav-toggle" type="checkbox" id="site-nav-toggle" aria-label="Toggle navigation">
+      <label class="site-header__menu-button" for="site-nav-toggle" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary">
+        <label class="site-nav__close" for="site-nav-toggle" aria-label="Close navigation">×</label>
+        <ul class="site-nav__list">
+          <li><a href="#welcome">Welcome</a></li>
+          <li><a href="#requirements">Requirements</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#conclusion">Conclusion</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <label class="site-nav-overlay" for="site-nav-toggle" aria-hidden="true"></label>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section" id="welcome">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Industrial Training Kit · Batch 2026</p>
+          <h2 class="hero__welcome">Welcome to the team!</h2>
+          <h1>Project 2: Responsive Web Layout</h1>
+          <p class="hero__lede">Step into the role of a Frontend Developer at DecodeLabs. This project is the adaptability phase: build a responsive webpage that works across different screen sizes using pure responsive logic.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#requirements">View requirements</a>
+            <a class="button button--secondary" href="#contact">Contact details</a>
+          </div>
+        </div>
+
+        <aside class="hero__panel" aria-labelledby="badge-heading">
+          <p class="eyebrow">Qualification Criteria</p>
+          <h2 id="badge-heading">Earn your badge</h2>
+          <p>Requirement: Complete project 2 to unlock other projects for next week.</p>
+          <p>Standard: All projects must be verified for quality.</p>
+          <p>Mandatory: Project 2 is the vital bridge to professional development for every intern.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--compact" id="requirements">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Goal</p>
+          <h2>Build a responsive web page that works across different screen sizes.</h2>
+        </div>
+
+        <div class="grid grid--cards">
+          <article class="card">
+            <p class="card__label">Key Requirement</p>
+            <h3>Use CSS media queries</h3>
+            <p>The layout must adapt at common breakpoints so content remains readable and usable on phones, tablets, and desktops.</p>
+          </article>
+          <article class="card">
+            <p class="card__label">Key Requirement</p>
+            <h3>Responsive navigation</h3>
+            <p>The navigation should collapse into a mobile menu and expand into an inline desktop navigation at larger widths.</p>
+          </article>
+          <article class="card">
+            <p class="card__label">Key Requirement</p>
+            <h3>Proper spacing and alignment</h3>
+            <p>Spacing, alignment, and hierarchy should stay clean so the page feels balanced on every viewport size.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="skills">
+      <div class="container split-layout">
+        <div class="section-heading">
+          <p class="eyebrow">Key Skills</p>
+          <h2>Responsive design, CSS layout techniques</h2>
+        </div>
+
+        <div class="skills-list">
+          <div class="skill-item">
+            <span>01</span>
+            <div>
+              <h3>Mobile-first structure</h3>
+              <p>Start with a simple small-screen layout, then layer in enhancements with media queries as the viewport grows.</p>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span>02</span>
+            <div>
+              <h3>Layout control</h3>
+              <p>Use flexbox and grid where each is strongest so the content stays aligned without breaking at intermediate sizes.</p>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span>03</span>
+            <div>
+              <h3>Cross-device clarity</h3>
+              <p>Keep typography, spacing, and navigation usable from desktop monitors down to mobile screens.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--statement" id="conclusion">
+      <div class="container statement">
+        <p class="eyebrow">Conclusion</p>
+        <h2>The best way to master frontend development is hands-on practice, not just theory.</h2>
+        <p>Don’t just aim to complete these projects; take them one by one, experiment with unique solutions like a hamburger menu for mobile or CSS Grid for complex layouts, and treat every broken alignment as a learning opportunity.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer__inner">
+      <div>
+        <p class="site-footer__title">Thank you</p>
+        <p class="site-footer__text">Your journey to becoming a professional developer begins right here, right now, with the very first breakpoint you set today.</p>
+      </div>
+
+      <div class="footer__contact">
+        <a href="tel:+918933006408">+91 89330 06408</a>
+        <a href="mailto:decolabs.tech@gmail.com">decolabs.tech@gmail.com</a>
+        <a href="https://www.decolabs.tech" target="_blank" rel="noreferrer">www.decolabs.tech</a>
+        <p>Greater Lucknow, India</p>
+      </div>
+    </div>
+    <p class="container site-footer__meta">DecodeLabs Frontend Development · Project 2 · Responsive Web Layout</p>
+  </footer>
+
+  <script>
+    const siteHeader = document.querySelector('.site-header');
+    const navToggle = document.getElementById('site-nav-toggle');
+    const nav = document.querySelector('.site-nav');
+    const navOverlay = document.querySelector('.site-nav-overlay');
+    const navClose = document.querySelector('.site-nav__close');
+    const navLinks = document.querySelectorAll('.site-nav a');
+
+    function syncNavState() {
+      const isDesktop = window.matchMedia('(min-width: 900px)').matches;
+      const isOpen = navToggle.checked;
+
+      if (isDesktop) {
+        siteHeader.classList.remove('is-nav-open');
+        document.body.classList.remove('nav-lock');
+        navToggle.checked = false;
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.style.removeProperty('display');
+        document.documentElement.style.removeProperty('overflow');
+        navOverlay.style.opacity = '';
+        navOverlay.style.visibility = '';
+        navOverlay.style.pointerEvents = '';
+        navOverlay.style.display = '';
+        nav.style.transform = '';
+        nav.style.pointerEvents = '';
+        return;
+      }
+
+      siteHeader.classList.toggle('is-nav-open', isOpen);
+      document.body.classList.toggle('nav-lock', isOpen);
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+
+      if (isOpen) {
+        nav.style.transform = 'translateX(0)';
+        nav.style.pointerEvents = 'auto';
+        navOverlay.style.opacity = '1';
+        navOverlay.style.visibility = 'visible';
+        navOverlay.style.pointerEvents = 'auto';
+      } else {
+        nav.style.transform = 'translateX(102%)';
+        nav.style.pointerEvents = 'none';
+        navOverlay.style.opacity = '0';
+        navOverlay.style.visibility = 'hidden';
+        navOverlay.style.pointerEvents = 'none';
+      }
+    }
+
+    navToggle.addEventListener('change', syncNavState);
+    navOverlay.addEventListener('click', (event) => {
+      event.preventDefault();
+      navToggle.checked = false;
+      syncNavState();
+    });
+    navClose.addEventListener('click', (event) => {
+      event.preventDefault();
+      navToggle.checked = false;
+      syncNavState();
+    });
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        navToggle.checked = false;
+        syncNavState();
+      });
+    });
+
+    syncNavState();
+    window.addEventListener('resize', syncNavState);
+  </script>
+</body>
+</html>

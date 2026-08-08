@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t-binding">
+  <title id="t-binding">Hand-stitched binding icon</title>
+  <rect x="10" y="8" width="44" height="48" rx="2" fill="none" stroke="#2F3B2C" stroke-width="2"/>
+  <path d="M20 8 V56" stroke="#2F3B2C" stroke-width="1.5"/>
+  <path d="M18 14 L22 18 M18 22 L22 26 M18 30 L22 34 M18 38 L22 42 M18 46 L22 50"
+        stroke="#A8823C" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
